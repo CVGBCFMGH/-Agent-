@@ -1,0 +1,2 @@
+API_KEY=你的key
+BASE_URL=https://api.deepseek.com/v1

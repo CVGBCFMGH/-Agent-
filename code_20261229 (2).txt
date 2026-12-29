@@ -1,0 +1,17 @@
+# Game Level Generator Agent
+> 对标 AI Agent 岗位练习项目，游戏 UGC 关卡生成 Agent，实现 Tool Calling + 自定义 Skill 关卡校验闭环。
+
+## 项目简介
+基于 Python 搭建 Agent 工作流，接收自然语言关卡需求，自动生成平台跳跃游戏关卡配置 JSON，并且调用自定义校验工具检查关卡合法性，发现缺陷后自动修正，形成规划-生成-校验-修正闭环。
+
+## 技术要点
+- Prompt Engineering：设定角色、固定输出 Schema
+- Tool Calling：自定义 Skill 关卡校验函数
+- Agent 闭环：大模型自主判断是否调用工具，根据校验结果迭代修改
+- 可扩展：后续可以对接 MCP Server，或者对接 Three.js / Godot 渲染关卡预览
+- 开发过程使用 AI Coding 辅助调试、重构代码
+
+## 运行方式
+1. 安装依赖
+```bash
+pip install -r requirements.txt
